@@ -1,0 +1,12 @@
+# Окружение и Python-кэш
+.venv/
+__pycache__/
+*.py[cod]
+
+# Кэши инструментов
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Локальные секреты
+.env
