@@ -10,3 +10,4 @@ __pycache__/
 
 # Локальные секреты
 .env
+LEARNING_PLAN.md
